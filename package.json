@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@tanstack/react-query": "^5.102.2",
-    "@tanstack/react-query-devtools": "^5.102.2"
+    "@tanstack/react-query-devtools": "^5.102.2",
+    "axios": "^1.19.0"
   }
 }
